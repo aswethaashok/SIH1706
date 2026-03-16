@@ -156,7 +156,6 @@ User uploads document → document parser → text extraction → summarization 
 | Deployment       | Docker + AWS             |
 
 
-
 ###  7. Key Innovation Points
 The optimized system introduces:
 Retrieval-Augmented AI chatbot
